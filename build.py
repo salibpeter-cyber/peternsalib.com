@@ -252,10 +252,28 @@ def build_research(site, pubs):
     return "\n".join(body)
 
 
+MONTHS = {m: i for i, m in enumerate(
+    ["january", "february", "march", "april", "may", "june", "july",
+     "august", "september", "october", "november", "december"], 1)}
+
+
+def date_key(p):
+    """(year, month, day) from a date like 'October 6, 2026' or 'June 2026'.
+
+    Newest first on the writing page. A month-only date sorts as day 0, so
+    it falls after the dated pieces from the same month; an entry with no
+    parseable date falls back to its year alone.
+    """
+    m = re.match(r"([A-Za-z]+)\.?\s+(?:(\d{1,2}),\s*)?(\d{4})", p.get("date") or "")
+    if m and m.group(1).lower() in MONTHS:
+        return (int(m.group(3)), MONTHS[m.group(1).lower()], int(m.group(2) or 0))
+    return (p.get("year") or 0, 0, 0)
+
+
 def build_writing(site, pubs):
     links = site["coauthor_links"]
     body = ['<section>\n<h1 class="section">Public writing</h1>']
-    for p in sorted(pubs["popular"], key=lambda x: (-(x.get("year") or 0), x["title"])):
+    for p in sorted(pubs["popular"], key=lambda x: (tuple(-v for v in date_key(x)), x["title"])):
         title = escape(p["title"])
         meta = [x for x in (coauthor_html(p.get("coauthors", []), links),
                             f"<em>{escape(p['venue'])}</em> ({escape(p.get('date') or str(p.get('year')))})") if x]
