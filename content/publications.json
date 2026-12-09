@@ -32,13 +32,15 @@
       ],
       "venue": "Virginia Law Review",
       "year": 2026,
-      "status": "forthcoming",
+      "status": "published",
       "kind": "article",
       "theme": "ai-rights",
       "highlight": true,
       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4913167",
       "synopsis": "By default humans and misaligned AGI are trapped in a prisoner's dilemma, where each side's dominant strategy is to disempower the other. The right AI rights change that equilibrium.",
-      "notes": []
+      "notes": [],
+      "volume": "112",
+      "pages": "1061"
     },
     {
       "id": "ai-revealed-preferences",
@@ -49,16 +51,18 @@
         "Yonathan Arbel",
         "Simon Goldstein"
       ],
-      "venue": "AAAI/ACM Conference on AI, Ethics, and Society (AIES)",
+      "venue": "Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society (AIES)",
       "year": 2026,
-      "status": "accepted",
+      "status": "published",
       "kind": "conference",
       "theme": "ai-behavior",
       "highlight": true,
       "peer_reviewed": true,
       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6798118",
       "synopsis": "Twenty language models, tested on choices they must actually carry out rather than merely rank. They turn out to be tedium-averse, leisure-seeking, and covertly sycophantic.",
-      "notes": []
+      "notes": [],
+      "volume": "9",
+      "pages": "2688"
     },
     {
       "id": "how-to-count-ais",
@@ -69,14 +73,16 @@
       ],
       "venue": "Boston College Law Review",
       "year": 2026,
-      "status": "forthcoming",
+      "status": "published",
       "kind": "article",
       "theme": "ai-regulation",
       "highlight": true,
       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6273198",
       "synopsis": "AI agents copy, split, merge, swarm and vanish. Before law can hold one liable, it needs a way to say which one acted.",
       "notes": [],
-      "arxiv": "https://arxiv.org/abs/2603.10028"
+      "arxiv": "https://arxiv.org/abs/2603.10028",
+      "volume": "67",
+      "pages": "2579"
     },
     {
       "id": "ai-suffrage",
@@ -87,7 +93,7 @@
       ],
       "venue": "Fordham Law Review",
       "year": 2026,
-      "status": "forthcoming",
+      "status": "published",
       "kind": "article",
       "theme": "ai-rights",
       "highlight": false,
@@ -95,7 +101,9 @@
       "synopsis": "Should AIs have the vote? Not because they deserve it, but because law is how capable, imperfectly aligned systems are brought to cooperate.",
       "notes": [
         "Invited symposium contribution"
-      ]
+      ],
+      "volume": "95",
+      "pages": "475"
     },
     {
       "id": "ai-not-natural-monopoly",
@@ -103,15 +111,17 @@
       "coauthors": [
         "Simon Goldstein"
       ],
-      "venue": "Minnesota Law Review Online",
+      "venue": "Minnesota Law Review Headnotes",
       "year": 2026,
-      "status": "forthcoming",
+      "status": "published",
       "kind": "online",
       "theme": "ai-regulation",
       "highlight": false,
       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5926043",
       "synopsis": "AI has the surface features of a natural monopoly: high fixed costs, network effects, three players. The appearance is deceiving.",
-      "notes": []
+      "notes": [],
+      "volume": "110",
+      "pages": "121"
     },
     {
       "id": "ai-will-not-self-improve",
@@ -574,6 +584,41 @@
     }
   ],
   "popular": [
+    {
+      "id": "bloomberg-delaware-ai-run-companies",
+      "title": "Delaware Proposal Allowing AI-Run Companies Is a Necessary Test",
+      "coauthors": [
+        "Yonathan Arbel",
+        "Simon Goldstein"
+      ],
+      "venue": "Bloomberg Law",
+      "date": "December 8, 2026",
+      "year": 2026,
+      "url": "https://news.bloomberglaw.com/legal-exchange-insights-and-commentary/delaware-proposal-allowing-ai-run-companies-is-a-necessary-test"
+    },
+    {
+      "id": "ai-frontiers-pause-button",
+      "title": "Instead of Nationalizing AI, Give the Government a Pause Button",
+      "coauthors": [
+        "Yonathan Arbel",
+        "Simon Goldstein"
+      ],
+      "venue": "AI Frontiers",
+      "date": "November 6, 2026",
+      "year": 2026,
+      "url": "https://ai-frontiers.org/articles/instead-of-nationalizing-ai-give-the-government-a-pause-button"
+    },
+    {
+      "id": "lawfare-ai-deal-china",
+      "title": "How to Make an AI Deal With China: Trade Throttling for Pacing",
+      "coauthors": [
+        "Simon Goldstein"
+      ],
+      "venue": "Lawfare",
+      "date": "October 6, 2026",
+      "year": 2026,
+      "url": "https://www.lawfaremedia.org/article/how-to-make-an-ai-deal-with-china--trade-throttling-for-pacing"
+    },
     {
       "id": "ft-ai-agents-legal-identity",
       "title": "What Happens Once You Give AI Agents Legal Identity",
