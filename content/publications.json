@@ -531,6 +531,16 @@
   ],
   "works_in_progress": [
     {
+      "id": "ai-criminals",
+      "title": "AI Criminals",
+      "coauthors": [
+        "Simon Goldstein"
+      ],
+      "theme": "ai-regulation",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7825901",
+      "synopsis": ""
+    },
+    {
       "id": "thousand-ai-constitutions",
       "title": "A Thousand AI Constitutions",
       "coauthors": [
