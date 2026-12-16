@@ -531,6 +531,16 @@
   ],
   "works_in_progress": [
     {
+      "id": "transformative-ai-research-agenda",
+      "title": "The Transformative AI Research Agenda",
+      "coauthors": [
+        "Simon Goldstein"
+      ],
+      "theme": "ai-regulation",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7834658",
+      "synopsis": ""
+    },
+    {
       "id": "ai-criminals",
       "title": "AI Criminals",
       "coauthors": [
