@@ -203,6 +203,14 @@
   ],
   "podcasts": [
     {
+      "work": "Peter Salib: Could Granting AI Legal Personhood Make Us Safer?",
+      "byline": "Henry Shevlin & Calum Chace",
+      "venue": "Exploring Machine Consciousness",
+      "date": "October 2026",
+      "sort": "2026-10",
+      "url": "https://www.prism-global.com/podcast/peter-salib-could-granting-ai-legal-personhood-make-us-safer"
+    },
+    {
       "work": "Peter Salib on the Legal and Policy Ramifications of the OpenAI-Hugging Face Postmortems",
       "byline": "Kevin Frazier",
       "venue": "Lawfare Daily",
@@ -217,6 +225,14 @@
       "date": "July 2026",
       "sort": "2026-07",
       "url": "https://newsletter.forethought.org/p/liberalism-forever"
+    },
+    {
+      "work": "The First Amendment Meets AI: Legal Insights with Peter Salib",
+      "byline": "Kevin Frazier",
+      "venue": "Scaling Laws",
+      "date": "August 2025",
+      "sort": "2025-08",
+      "url": "https://www.youtube.com/watch?v=p-mm6_XR9IA"
     },
     {
       "work": "AI Rights for Human Safety",
