@@ -161,6 +161,17 @@ Word. There is no LibreOffice, pandoc or LaTeX on the machine.
 in this file are stale on Peter's current Mac; `drift.py` without an argument reports
 "No CV". Pass the path: `python3 drift.py ~/Dropbox/CV-PeterSalib.docx`.
 
+**CV backups go in `Website Update/CV backups/`, never next to the CV.** Before editing the
+CV, copy the .docx and .pdf there as `CV-PeterSalib.backup-YYYYMMDD-HHMMSS.*`. Peter does
+not want old copies cluttering his Dropbox root (said so 17 Dec 2026, after fourteen had
+piled up there).
+
+```bash
+TS=$(date '+%Y%m%d-%H%M%S'); B="$HOME/Dropbox/Claude/Website Update/CV backups"
+cp -p ~/Dropbox/CV-PeterSalib.docx "$B/CV-PeterSalib.backup-$TS.docx"
+cp -p ~/Dropbox/CV-PeterSalib.pdf  "$B/CV-PeterSalib.backup-$TS.pdf"
+```
+
 **`escape(url, quote=True)` turns apostrophes into `&#x27;`.** Browsers decode this
 correctly; naive link checkers do not. One Lawfare URL will always look broken and isn't.
 
